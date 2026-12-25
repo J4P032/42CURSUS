@@ -1,4 +1,6 @@
 42Cursus DOCs/
 tests/
 CURSUS.png
+*.o
+*.gen
 

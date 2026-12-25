@@ -22,7 +22,7 @@ $(LIBRARY):
 	@make -C libft
 
 $(MINILIBX):
-	@make -C minilibx-linux
+	@make -C minilibx-linux CC="cc -std=gnu11"
 
 %.o: %.c so_long.h
 	@$(CC) $(CFLAGS) -c $< -o $@
