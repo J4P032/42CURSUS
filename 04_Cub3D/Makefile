@@ -1,5 +1,5 @@
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -g
+CFLAGS = -Wall -Wextra -Werror -std=gnu99 #-g
 NAME = cub3D
 NAME_BONUS = cub3D_bonus
 LIBRARY = ./libft/libft.a
