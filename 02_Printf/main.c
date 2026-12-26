@@ -6,11 +6,13 @@
 /*   By: jrollon- <jrollon-@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/11 11:35:23 by jrollon-          #+#    #+#             */
-/*   Updated: 2025/02/12 17:55:33 by jrollon-         ###   ########.fr       */
+/*   Updated: 2026/12/26 14:11:07 by jrollon-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdio.h>
+#include <stdlib.h>
+#include "ft_printf.h"
 
 int main (void)
 {
