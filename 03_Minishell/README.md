@@ -67,7 +67,8 @@ Se han implementado los siguientes comandos internos para que funcionen sin nece
 ### Requisitos previos
 
 - Compilador `cc` y `make`.
-- Librería `readline` instalada en el sistema.
+- Librería `readline` instalada en el sistema:
+    sudo apt update && sudo apt install libreadline-dev
 
 ### Compilación
 
