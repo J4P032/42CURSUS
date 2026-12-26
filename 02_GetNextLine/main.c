@@ -6,7 +6,7 @@
 /*   By: jrollon- <jrollon-@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/27 18:18:57 by jrollon-          #+#    #+#             */
-/*   Updated: 2025/02/10 09:57:34 by jrollon-         ###   ########.fr       */
+/*   Updated: 2026/12/26 14:02:16 by jrollon-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,12 +20,12 @@ int	main(int argc, char **argv)
 	int		flag = 1;
 	int		i = 0;
 
-	/* if (argc != 2)
-		return (1); */
-	(void)argc;
-	(void)argv;
+	if (argc != 2)
+		return (1);
+	//(void)argc;
+	//(void)argv;
 	linea = NULL;
-	fd = open("TEST/dib4.txt", O_RDONLY);
+	fd = open(argv[1], O_RDONLY);
 	if (fd == -1)
 		write(2, "Error reading\n", 14);
 
